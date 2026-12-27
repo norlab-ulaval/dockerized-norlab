@@ -85,7 +85,9 @@ function dn::callback_execute_compose_pre() {
         tensorrt_release=24.10
       elif [[ "${UBUNTU_VERSION_MAJOR}" == "24" ]]; then
         # Latest available at the time
-        tensorrt_release=25.06
+#        tensorrt_release=25.06
+        # Should work with Ubuntu 24.04 # (CRITICAL) ToDo: implement <-- we are here
+        tensorrt_release=25.12
       fi
 
       # 💎 Run 'dockerized-norlab-scripts/build_script/dn_push_tensorrt_to_norlab_dockerhub.bash'
